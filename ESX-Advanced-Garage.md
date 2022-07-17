@@ -24,7 +24,7 @@ ESX.TriggerServerCallback('esx_advancedgarage:getOwnedVehicles', function(ownedV
 end, pJob, 'customcategory')
 ```
   * Change - `customcategory` to whatever the Category is.
-    * Example - chevys`
+    * Example - `chevys`
 
 ### Step 2: Go to `locales/en.lua` & do the following:
 * Under `['vans'] = 'Vans',`
