@@ -11,6 +11,8 @@ Go to `server/main.lua` of `esx_property` & do the following:
 
 ***
 ## Adding Categories
+* Note - Make sure that the `customcategory` is set similar to how you set it up in `esx_advancedvehicleshop`
+
 ### Step 1: Go to `client/main.lua` & do the following:
 * Under `elseif pJob == 'civ' and vType == 'cars' then`
   * Add - 
@@ -22,13 +24,13 @@ ESX.TriggerServerCallback('esx_advancedgarage:getOwnedVehicles', function(ownedV
 end, pJob, 'customcategory')
 ```
   * Change - `customcategory` to whatever the Category is.
-    * Example - `customchevys`
+    * Example - chevys`
 
 ### Step 2: Go to `locales/en.lua` & do the following:
 * Under `['vans'] = 'Vans',`
   * Add - `['customcategory'] = 'custom category',`
   * Change - `customcategory` to whatever the Category is.
-    * Example - `customchevys`
+    * Example - `['chevys'] = 'Chevys',`
 
 ### Step 3: Go to `server/main.lua` & do the following:
 * Under - 
@@ -56,6 +58,6 @@ elseif type == 'customcategory' then
 	end)
 ```
   * Change - `customcategory` to whatever the Category is.
-    * Example - `customchevys`
+    * Example - `chevys`
   * Change - `ownedCustomCategory` to whatever the Category is.
     * Example - `OwnedChevys`
